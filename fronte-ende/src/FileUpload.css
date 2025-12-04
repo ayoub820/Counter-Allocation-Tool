@@ -1,0 +1,42 @@
+/* Add these to your existing FileUpload.css */
+
+/* Loading state */
+.upload-button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+/* Method descriptions */
+.method-description {
+  margin-top: 5px;
+  font-size: 0.9em;
+  color: #666;
+  font-style: italic;
+}
+
+/* Method used indicator */
+.upload-method-used {
+  margin-top: 10px;
+  font-weight: 500;
+  color: #004080;
+}
+
+/* File input improvements */
+.upload-file-input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+/* Select dropdown styling */
+select.upload-file-input {
+  cursor: pointer;
+}
+
+/* Success message */
+.upload-success {
+  color: #2e7d32;
+  font-weight: 500;
+}
